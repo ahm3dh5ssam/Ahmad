@@ -1,0 +1,83 @@
+/* Reset أساسي */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* خلفية الصفحة */
+body {
+  background-color: #1c1c1c; /* أسود فحمي */
+  color: #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+/* الكارت */
+.card {
+  background: #2a2a2a; /* أغمق من الباكجراوند */
+  border-radius: 20px;
+  padding: 30px;
+  text-align: center;
+  width: 350px;
+  box-shadow: 0 0 20px rgba(0, 255, 200, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px rgba(0, 255, 200, 0.25);
+}
+
+/* الصورة */
+.card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #00bfa5; /* أكوا مطفي */
+  object-fit: cover;
+  margin-bottom: 15px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.card img:hover{
+    transform: scale(1.2);
+    border-radius: 50%;
+}
+
+/* الاسم */
+.card h2 {
+  font-size: 1.5rem;
+  color: #00bfa5; /* أكوا مطفي */
+  margin-bottom: 10px;
+}
+
+/* النص */
+.card p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 10px;
+  color: #cccccc;
+}
+
+/* أيقونات السوشيال */
+.icons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.icons a {
+  color: #00bfa5; /* أكوا مطفي */
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.icons a:hover {
+  color: #00e6cc; /* درجة أفتح */
+  transform: scale(1.2);
+}
